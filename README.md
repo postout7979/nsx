@@ -3,7 +3,7 @@ nsx tier0, tgw, vpc의 assign된 placement를 확인
 nsx vpc의 edge node에 대한 relocation을 수행
 
 
-'
+```
 root@dev01:/home/root/nsx-scripts# ./vpc_edge_map.py -k
 NSX Manager FQDN: wd-nsx.vcf.local
 User name [admin]:
@@ -29,4 +29,4 @@ wd-vks-org  vpc-vvjh                      transit-gateway-ss27     wd-edge03    
 wd-vks-org  vpc-yb7c                      transit-gateway-ss27     wd-edge03         wd-edge04          sub-t0     wd-edge03*       wd-edge04
 
 [+] 9 row(s) saved to vpc_edge_map_20261129_072138.csv
-'
+```
