@@ -5,7 +5,7 @@ nsx vpc의 edge node에 대한 relocation을 수행
 
 ```
 root@dev01:/home/root/nsx-scripts# ./vpc_edge_map.py -k
-NSX Manager FQDN: wd-nsx.vcf.local
+NSX Manager FQDN: wd-nsx.vcf.xxx
 User name [admin]:
 Password:
   1) Default  (id: default)
